@@ -1,1 +1,8 @@
-Welcome to the 326_project wiki!
+Closeknit is a social network that addresses a lot of the problems we see with social networks:
+
+
+**Too many friends**. Many of your "friends" on social media are likely people that you don't know very well if at all. Which means you have to see what they're talking about even if you don't know them very well. Closeknit makes it impossible to add friends unless you already have contact with them. Additionally, Closeknit users are limited to 99 friends which forces users to only stay connected with those that they most care about hearing from and interacting with.  
+
+**Putting on a persona**. On a lot of social media websites, people put on a show. They won't put their real life out there because they feel as if they are in competition with others to get likes and interaction. Thus people only show the best of their lives and won't act as they do in person. It is also likely people are afraid of being judged or perhaps ostracized by people they don't know yet or may not know well. Closeknit addresses these problems by being totally closed. No account is searchable it is only when the user has the correct username and friend code that they can add someone and even then they must accept the request. Closeknit doesn't have traditional likes or hearts either, instead, reactions are displayed as a percent within a bar. This way people don't know how many likes they got just what ratio they have of likes. 
+
+ 
