@@ -1,0 +1,1 @@
+![](https://github.com/sivanmyers/326_project/blob/master/docs/imgs/page_layout.png?raw=true)
